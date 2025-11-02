@@ -1,0 +1,18 @@
+#pragma once
+#include <iostream>
+using namespace std;
+
+class Heure
+{
+private:
+	int heure;
+	int minute;
+	int seconde;
+public:
+	Heure();
+	Heure(int, int, int);
+	void afficher() const;
+	bool operator>(Heure);
+
+};
+
